@@ -6,9 +6,12 @@ Ricardo Ceballos Peña, Computer engineer at the University of Guadalajara, He d
 
 # History
 
+## Ricardosoft Mundial 1998
+  A game for MS-DOS, that reflects a worldwide soccer competition.
+
 ## Ricardosoft Bloques
 
-The first game that Ricardo programmed in 2006 was simple, It was to accommodate lines of four blocks or more of the same color to remove them and thus move to the next level, called Ricardosoft Bloques, He also implemented several versions in different programming languages such as C ++ and Java, And also for different platforms like MS-DOS, WEB pages and for cell phones.
+The first game that Ricardo programmed for cell phones in 2006 was simple, It consisted about to accommodate lines of four blocks or more of them of the same color to remove them and thus move to the next level, called Ricardosoft Bloques, He also implemented several versions in different programming languages such as C ++ and Java, And also for different platforms like MS-DOS, WEB pages and for cell phones.
 
 ### Second mexican veideogame contest
 Shortly afterwards Ricardo received an invitation to participate in the second Mexican video game contest.

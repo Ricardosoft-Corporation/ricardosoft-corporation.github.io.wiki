@@ -19,7 +19,7 @@ Shortly afterwards Ricardo received an invitation to participate in the second M
 This event was held in 2006 at the four seasons hotel in Mexico City, promoted by the Electronic Game Show, in the contest were awarded projects of different categories and coming from all over the Mexican Republic.
 
 Ricardo won first place in the mobile category
-![Ricardo on the contest](https://www.ricardosoft.com/events/event2006/imagen0.jpg)
+![Ricardo on the contest](https://www.ricardosoft.com/events/event2006/image0.jpg)
 
 
 ## Mexican fighters for MS-DOS

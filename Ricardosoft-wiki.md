@@ -1,0 +1,117 @@
+Welcome to the ricardosoft-corporation.github.io wiki!
+
+# Introduction
+
+Ricardo Ceballos Peña, Computer engineer at the University of Guadalajara, He develops in his spare time some personal projects.
+
+# History
+
+## Ricardosoft Bloques
+
+The first game that Ricardo programmed in 2006 was simple, It was to accommodate lines of four blocks or more of the same color to remove them and thus move to the next level, called Ricardosoft Bloques, He also implemented several versions in different programming languages such as C ++ and Java, And also for different platforms like MS-DOS, WEB pages and for cell phones.
+
+### Second mexican veideogame contest
+Shortly afterwards Ricardo received an invitation to participate in the second Mexican video game contest.
+
+This event was held in 2006 at the four seasons hotel in Mexico City, promoted by the Electronic Game Show, in the contest were awarded projects of different categories and coming from all over the Mexican Republic.
+
+Ricardo won first place in the mobile category
+
+### Mexican fighters for MS-DOS
+
+Ricardo had taken the first step, he had the base for his next projects, immediately after, he began to think about the next video game, In his adolescence he played a popular game about fighting characters at arcade machines. Since then, he dreamed of someday to develop a  similar game but with Mexican characters and that the history will be carried out in national territory.
+
+
+In the year 2006 Ricardo started with the design of the characters and with the task of programming the game that was initially written in the C ++ programming language for the MS-DOS Operating System
+
+Then, he continued playing and testing with his prototype of the game until reaching the desired product.
+
+Thus, the first version of "Ricardosoft Peleadores Mexicanos" was born
+
+### Mexican fighters applet
+
+Subsequently, in the following year created a new version to be played in web pages.
+
+All their games were created from scratch without using any engine, which can be checked with the final file size.
+
+### Mexican fighters for cell phones
+
+And later another one for all cell phones that support the Java Virtual Machine.
+
+In the final product it was possible to choose one of ten different fighters where each one represents a state of the Mexican nation.
+
+### Mexican fighters in IUSACELLS's online store
+
+Now it only remained to market the game, In 2008 Ricardo managed to contact the director of the second largest telephone company in Mexico, which had an online game store for cell phones.
+
+Ricardo reached an agreement with the company to market the game, the day he signed the contract, also he asked about what documents were required to formalize the deal, they replied that all companies that had their games published in their online store were companies Foreigners so that the list of documents required was for foreign companies and that Ricardo was the first Mexican who published his game in the national market.
+
+It was thus that "Ricardosoft  Mexicans Fighters" would become the first videogame commercialized legally and that was available in all the Mexican Republic through an online game store.
+
+After several months of sales and billing, at the end of 2008, suddenly and without prior notice, the telephone company removed the Fighters game from its online catalog. When questioned the reason of such fact they replyed that they only would accept videogames of great companies and great titles of classic superheroes
+
+It seemed the end of Mexican fighters, Mexican companies turned their backs.
+
+Game Over?
+
+### Mexican fighters for iOS
+
+that same year, Ricardo realized that the Steve Job's company had recently opened its own virtual app store called App Store, where any small or large developer could publish their creations.
+
+There was hope for Mexican Fighters, but the challenge was great, the SDK and technology was very new, there were few games and to program those apps it required to learn a new programming language: Objective C and a new platform. The question was, would he succeed?
+
+### Mundial 2010 game for iPad and for cellphones
+
+In the year 2010, appears the iPad, immediately after, he creates "Ricardosoft Mundial 2010”, a game compatible with the iPad that makes  reference to a Soccer tournament, allowing the player to play from qualifying to the final match of the world cup .
+
+In addition to the game for iPad, it also programmed versions for Nokia and Sony Ericsson cell phones and he published them in the App stores of their respective companies. Thus, the game was available in three different app stores, Apple, Nokia and Sony Ericsson and (was written) in three different programming languages
+
+### Ricardosoft on Quo magazine event
+
+In 2010, Quo magazine organized an event that invited the thirty most outstanding Mexican scientists of the country, the thirty most brilliant minds of Mexico, Ricardo was among the thirty finalists.
+
+Quo and Discovery Minds Awards. The recognition that was lacking in our country to projects outstanding in the last ten years, undertaken by Mexicans who have benefited our lives, Mexico discovers, creates, thinks, the time has come to reward Mexican genius. Quo and Discovery Minds
+
+Last October 13 at the Technology Museum in Mexico City, Quo and Discovery Channel paid tribute to the brilliant minds of ten Mexicans.
+
+Quo and Discovery Minds Are Minds That Help Us Become Better, Who have decided to do more, have decided to discover and have decided to transform.
+
+The idea of recognizing certain minds that are working on aspects such as science, history, the environment ...
+
+The president of the national system for the development of the family Margarita Zavala, awarded to the winners of the first edition of Quo Discovery awards that foster the spirit of science, innovation and creativity of Mexican culture.
+
+…And of the things that we have to celebrate in our country is that to fulfill two hundred years we can recognize men and women of this quality, who will also be the ones who will mark the next one hundred years of the history of our country
+
+
+It is available for free on App Store
+
+### Ricardosoft Mexican History game
+
+Year 2011: Ricardo program "Mexican History”, a game to play on XBOX through XBOX Live. With the game, any one could learn the  Mexican History, allowing to select one of several campaigns like Independence, Revolution and Reformation, among others.
+
+Well, it turns out that these video games can help someone to become a brilliant mind, this is the case of Ricardo Ceballos, video game programmer and future mind 2010, winner of this award ...
+
+Programmer of videojuegos mind quo future 2010, these awards to brilliant minds that grant discovery and the magazine quo, it is always a pleasure to find brilliant minds. One is happy after talking ... Of course
+
+### Ricardored web application
+
+Then, in Year 2012: He created a web application for electronic billing, social network and various services, used the most modern techniques and development tools.
+
+### Mexican Fighters for android
+
+Year 2013: The Android operating system grows in popularity and with it, He creates a new version of Mexican Fighters for that platform. The version of the game is much improved compared to its predecessors.
+
+The game is available for free on Google Play
+
+And he does the same for a new game of soccer: Mexican Soccer for Android, where each team represents a state of the country.
+
+It is available for free on Google Play
+
+### Ricardosoft Mundial 2014 for iphone
+
+Subsequently, in 2014, Ricardo implements World Cup 2014 for Android, a game where you can fully live the contest, allowing the player to submerge in the first round, to then classify the qualifying rounds, and if you have practice, pass to Eighth-finals or even the grand finale.
+
+It is available for free on Google Play
+
+### Ricardosoft Mundial 2018 VR
+Ricardosoft Mundial 2018 VR is the first mexican vodeogame for virtual reality

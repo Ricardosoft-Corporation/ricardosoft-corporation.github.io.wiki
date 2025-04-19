@@ -73,17 +73,19 @@ In addition to the game for iPad, it also programmed versions for Nokia and Sony
 
 In 2010, Quo magazine organized an event that invited the thirty most outstanding Mexican scientists of the country, the thirty most brilliant minds of Mexico, Ricardo was among the thirty finalists.
 
-Quo and Discovery Minds Awards. The recognition that was lacking in our country to projects outstanding in the last ten years, undertaken by Mexicans who have benefited our lives, Mexico discovers, creates, thinks, the time has come to reward Mexican genius. Quo and Discovery Minds
+The press wrote:
 
-Last October 13 at the Technology Museum in Mexico City, Quo and Discovery Channel paid tribute to the brilliant minds of ten Mexicans.
+`Quo and Discovery Minds Awards. The recognition that was lacking in our country to projects outstanding in the last ten years, undertaken by Mexicans who have benefited our lives, Mexico discovers, creates, thinks, the time has come to reward Mexican genius. Quo and Discovery Minds`
 
-Quo and Discovery Minds Are Minds That Help Us Become Better, Who have decided to do more, have decided to discover and have decided to transform.
+`Last October 13 at the Technology Museum in Mexico City, Quo and Discovery Channel paid tribute to the brilliant minds of ten Mexicans.`
 
-The idea of recognizing certain minds that are working on aspects such as science, history, the environment ...
+`Quo and Discovery Minds Are Minds That Help Us Become Better, Who have decided to do more, have decided to discover and have decided to transform.`
 
-The president of the national system for the development of the family Margarita Zavala, awarded to the winners of the first edition of Quo Discovery awards that foster the spirit of science, innovation and creativity of Mexican culture.
+`The idea of recognizing certain minds that are working on aspects such as science, history, the environment ...`
 
-…And of the things that we have to celebrate in our country is that to fulfill two hundred years we can recognize men and women of this quality, who will also be the ones who will mark the next one hundred years of the history of our country
+`The president of the national system for the development of the family Margarita Zavala, awarded to the winners of the first edition of Quo Discovery awards that foster the spirit of science, innovation and creativity of Mexican culture.`
+
+`…And of the things that we have to celebrate in our country is that to fulfill two hundred years we can recognize men and women of this quality, who will also be the ones who will mark the next one hundred years of the history of our country`
 
 
 It is available for free on App Store

@@ -18,6 +18,8 @@ Shortly afterwards Ricardo received an invitation to participate in the second M
 
 This event was held in 2006 at the four seasons hotel in Mexico City, promoted by the Electronic Game Show, in the contest were awarded projects of different categories and coming from all over the Mexican Republic.
 
+
+
 Ricardo won first place in the mobile category
 ![Ricardo on the contest](https://www.ricardosoft.com/events/event2006/image0.jpg)
 
@@ -64,11 +66,14 @@ On the year 2009, Ricardo realized that the Steve Job's company had recently ope
 
 There was hope for Mexican Fighters, but the challenge was great, the SDK and technology was very new, there were few games and to program those apps it required to learn a new programming language: Objective C and a new platform. The question was, would he succeed?
 
-## Mundial 2010 game for iPad and for cellphones
+## Mundial 2010 game for iPad and iPhone and for cellphones
 
 In the year 2010, appears the iPad, immediately after, he creates "Ricardosoft Mundial 2010”, a game compatible with the iPad that makes  reference to a Soccer tournament, allowing the player to play from qualifying to the final match of the world cup .
 
 In addition to the game for iPad, it also programmed versions for Nokia and Sony Ericsson cell phones and he published them in the App stores of their respective companies. Thus, the game was available in three different app stores, Apple, Nokia and Sony Ericsson and (was written) in three different programming languages
+
+![618022](https://github.com/user-attachments/assets/014b43a7-ee73-4cab-819d-d2fd9712d427)
+
 
 ## Ricardosoft on Quo magazine event
 
@@ -107,6 +112,10 @@ Then, in Year 2012: He created ricardored3 web application for managing personal
 
 In Year 2013: He rewroted the previous version of Ricardored3 to create Ricardored4 a moders web application to include electronic invoices and enterprise support.
 
+![ricardored28012013_1](https://github.com/user-attachments/assets/1610240d-299a-483c-a753-3688304e7ef0)
+
+
+
 ## Mexican Fighters for android
 
 Year 2013: The Android operating system grows in popularity and with it, He creates a new version of Mexican Fighters for that platform. The version of the game is much improved compared to its predecessors.
@@ -114,6 +123,8 @@ Year 2013: The Android operating system grows in popularity and with it, He crea
 The game is available for free on Google Play
 
 [Peleadores mexicanos para android](https://play.google.com/store/apps/details?id=com.ricardosoft.games.android.peleadoresmexicanos)
+
+
 
 ## Ricardosoft Mundial 2014 for android
 

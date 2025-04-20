@@ -108,6 +108,7 @@ The press wrote:
 
 `…And of the things that we have to celebrate in our country is that to fulfill two hundred years we can recognize men and women of this quality, who will also be the ones who will mark the next one hundred years of the history of our country`
 
+![mvallejo-023329-015](https://github.com/user-attachments/assets/6d253a2c-d542-45e2-8b8c-d56fdd05ca8f)
 
 
 ## Ricardosoft Mexican History game

@@ -105,9 +105,11 @@ It is available for free on App Store
 
 Year 2011: Ricardo program "Mexican History”, a game to play on XBOX through XBOX Live. With the game, any one could learn the  Mexican History, allowing to select one of several campaigns like Independence, Revolution and Reformation, among others.
 
-Well, it turns out that these video games can help someone to become a brilliant mind, this is the case of Ricardo Ceballos, video game programmer and future mind 2010, winner of this award ...
+Sergio sarmiento on the radio press commented:
 
-Programmer of videojuegos mind quo future 2010, these awards to brilliant minds that grant discovery and the magazine quo, it is always a pleasure to find brilliant minds. One is happy after talking ... Of course
+`Well, it turns out that these video games can help someone to become a brilliant mind, this is the case of Ricardo Ceballos, video game programmer and future mind 2010, winner of this award ...`
+
+`Programmer of videojuegos mind quo future 2010, these awards to brilliant minds that grant discovery and the magazine quo, it is always a pleasure to find brilliant minds. One is happy after talking ... Of course`
 
 ## Ricardored web application
 

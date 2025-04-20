@@ -102,11 +102,9 @@ Programmer of videojuegos mind quo future 2010, these awards to brilliant minds 
 
 ## Ricardored web application
 
-Then, in Year 2012: He created ricardored3 web application for electronic billing, social network and various services, used the most modern techniques and development tools.
+Then, in Year 2012: He created ricardored3 web application for managing personal billing, social network, job searching and ads publishing. Using the most modern techniques and development tools.
 
-Then, in Year 2012: He created ricardored3 web application for electronic billing, social network and various services, used the most modern techniques and development tools.
-
-In Year 2012: He rewroted the previous version to create ricardored4 a modersweb application to include electronic invoices and enterprise support.
+In Year 2012: He rewroted the previous version of Ricardored3 to create Ricardored4 a moders web application to include electronic invoices and enterprise support.
 
 ## Mexican Fighters for android
 

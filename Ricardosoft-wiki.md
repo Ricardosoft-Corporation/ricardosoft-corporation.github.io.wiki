@@ -7,15 +7,7 @@ Welcome to the ricardosoft-corporation.github.io wiki!
 
 | |  |
 | ------------- | --- |
-| Ricardo Ceballos Peña, Computer engineer at the University of Guadalajara, He develops in his spare time some personal projects.  | ![100_0788](https://github.com/user-attachments/assets/90a95a0c-4bb3-478e-8089-f4adbfe8a0b7)  |
-
-
-
-
-
-
-
-
+| Ricardo Ceballos Peña, Computer engineer at the University of Guadalajara, He develops in his spare time some personal projects. This is a list of his main projects. | ![100_0788](https://github.com/user-attachments/assets/90a95a0c-4bb3-478e-8089-f4adbfe8a0b7)  |
 
 ## Ricardosoft Mundial 1998
 

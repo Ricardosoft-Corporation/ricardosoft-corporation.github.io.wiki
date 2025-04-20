@@ -3,6 +3,7 @@ Welcome to the ricardosoft-corporation.github.io wiki!
 # Introduction
 
 Ricardo Ceballos Peña, Computer engineer at the University of Guadalajara, He develops in his spare time some personal projects.
+![100_0788](https://github.com/user-attachments/assets/90a95a0c-4bb3-478e-8089-f4adbfe8a0b7)
 
 # History
 
@@ -74,6 +75,9 @@ In addition to the game for iPad, it also programmed versions for Nokia and Sony
 
 ![618022](https://github.com/user-attachments/assets/014b43a7-ee73-4cab-819d-d2fd9712d427)
 
+![UNADJUSTEDNONRAW_thumb_1b](https://github.com/user-attachments/assets/c642c8c2-5992-440f-a7b6-11a27af7576a)
+
+
 
 ## Ricardosoft on Quo magazine event
 
@@ -94,7 +98,6 @@ The press wrote:
 `…And of the things that we have to celebrate in our country is that to fulfill two hundred years we can recognize men and women of this quality, who will also be the ones who will mark the next one hundred years of the history of our country`
 
 
-It is available for free on App Store
 
 ## Ricardosoft Mexican History game
 
@@ -124,6 +127,7 @@ The game is available for free on Google Play
 
 [Peleadores mexicanos para android](https://play.google.com/store/apps/details?id=com.ricardosoft.games.android.peleadoresmexicanos)
 
+![100_1348](https://github.com/user-attachments/assets/d5dfb470-c1aa-4961-acd0-5f2561ef55ea)
 
 
 ## Ricardosoft Mundial 2014 for android

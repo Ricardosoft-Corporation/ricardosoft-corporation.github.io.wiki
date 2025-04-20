@@ -1,17 +1,30 @@
+
+
 Welcome to the ricardosoft-corporation.github.io wiki!
+
 
 # Introduction
 
-Ricardo Ceballos Peña, Computer engineer at the University of Guadalajara, He develops in his spare time some personal projects.
-![100_0788](https://github.com/user-attachments/assets/90a95a0c-4bb3-478e-8089-f4adbfe8a0b7)
+| |  |
+| ------------- | ------------- |
+| Ricardo Ceballos Peña, Computer engineer at the University of Guadalajara, He develops in his spare time some personal projects.  | ![100_0788](https://github.com/user-attachments/assets/90a95a0c-4bb3-478e-8089-f4adbfe8a0b7)  |
+
+
+
+
+
 
 # History
+| | |
+| --- | --- |
+| git status | List all new or modified files |
+
 
 ## Ricardosoft Mundial 1998
-  A game for MS-DOS, that reflects a worldwide soccer competition.
 
-![mundial1998](https://github.com/user-attachments/assets/bce81c4f-f85e-49a5-947b-3bdb7f8a3a52)
-
+| | |
+| --- | --- |
+| A game for MS-DOS, that reflects a worldwide soccer competition. | ![mundial1998](https://github.com/user-attachments/assets/bce81c4f-f85e-49a5-947b-3bdb7f8a3a52) |
 
 ## Ricardosoft Bloques
 

@@ -127,6 +127,9 @@ Sergio sarmiento on the radio press commented:
 
 `Programmer of videojuegos mind quo future 2010, these awards to brilliant minds that grant discovery and the magazine quo, it is always a pleasure to find brilliant minds. One is happy after talking ... Of course`
 
+![sc3](https://github.com/user-attachments/assets/5b401613-585d-498d-904e-d1098f932e7f)
+
+
 ## Ricardored web application
 
 Then, in Year 2012: He created ricardored3 web application for managing personal billing, social network, job searching and ads publishing. Using the most modern techniques and development tools.

@@ -19,7 +19,14 @@ Welcome to the ricardosoft-corporation.github.io wiki!
 
 | | |
 | --- | --- |
-| The first game that Ricardo programmed for cell phones in 2006 was simple, It consisted about to accommodate lines of four blocks or more of them of the same color to remove them and thus move to the next level, called Ricardosoft Bloques, He also implemented several versions in different programming languages such as C ++ and Java, And also for different platforms like MS-DOS, WEB pages and for cell phones (2008).| ![rsbloques2](https://github.com/user-attachments/assets/6f707cad-ccd0-4fff-9fd3-80ca5e73fd14) ![BLOQUES-APPLEpng](https://github.com/user-attachments/assets/0ede5ff9-ebe6-422c-b199-d0334325e27f) |
+| The first game that Ricardo programmed for cell phones in 2006 was simple, It consisted about to accommodate lines of four blocks or more of them of the same color to remove them and thus move to the next level, called Ricardosoft Bloques, He also implemented several versions in different programming languages such as C ++ and Java, And also for different platforms like MS-DOS, WEB pages and for cell phones (2008). | ![rsbloques2](https://github.com/user-attachments/assets/6f707cad-ccd0-4fff-9fd3-80ca5e73fd14) ![BLOQUES-APPLEpng](https://github.com/user-attachments/assets/0ede5ff9-ebe6-422c-b199-d0334325e27f) |
+
+* Year: 2006 
+* Language: C++ and Java 
+* Platforms: MS-DOS and Java Me
+
+
+
 
 ## Second mexican videogame contest invitation
 

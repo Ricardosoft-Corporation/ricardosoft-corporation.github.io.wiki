@@ -82,6 +82,8 @@ On the year 2009, Ricardo realized that the Steve Job's company had recently ope
 
 There was hope for Mexican Fighters, but the challenge was great, the SDK and technology was very new, there were few games and to program those apps it required to learn a new programming language: Objective C and a new platform. The question was, would he succeed?
 
+
+
 ## Mundial 2010 game for iPad and iPhone and for cellphones
 
 In the year 2010, appears the iPad, immediately after, he creates "Ricardosoft Mundial 2010”, a game compatible with the iPad that makes  reference to a Soccer tournament, allowing the player to play from qualifying to the final match of the world cup .
@@ -92,6 +94,7 @@ In addition to the game for iPad, it also programmed versions for Nokia and Sony
 
 ![UNADJUSTEDNONRAW_thumb_1b](https://github.com/user-attachments/assets/c642c8c2-5992-440f-a7b6-11a27af7576a)
 
+![1044466_10151687022823766_1943710994_n](https://github.com/user-attachments/assets/5cabfbb1-22a1-4b66-b158-f672d2411107)
 
 
 ## Ricardosoft on Quo magazine event

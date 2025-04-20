@@ -9,7 +9,7 @@ Welcome to the ricardosoft-corporation.github.io wiki!
 | ------------- | ------------- |
 | Ricardo Ceballos Peña, Computer engineer at the University of Guadalajara, He develops in his spare time some personal projects.  | ![100_0788](https://github.com/user-attachments/assets/90a95a0c-4bb3-478e-8089-f4adbfe8a0b7)  |
 
-
+A game for MS-DOS, that reflects a worldwide soccer com
 
 
 
@@ -22,7 +22,7 @@ Welcome to the ricardosoft-corporation.github.io wiki!
 
 ## Ricardosoft Mundial 1998
 
-| | |
+|  | |
 | --- | --- |
 | A game for MS-DOS, that reflects a worldwide soccer competition. | ![mundial1998](https://github.com/user-attachments/assets/bce81c4f-f85e-49a5-947b-3bdb7f8a3a52) |
 
@@ -44,17 +44,9 @@ Ricardo won first place in the mobile category
 
 ## Mexican fighters for MS-DOS
 
-Ricardo had taken the first step, he had the base for his next projects, immediately after, he began to think about the next video game, In his adolescence he played a popular game about fighting characters at arcade machines. Since then, he dreamed of someday to develop a  similar game but with Mexican characters and that the history will be carried out in national territory.
-
-
-In the year 2006 Ricardo started with the design of the characters and with the task of programming the game that was initially written in the C ++ programming language for the MS-DOS Operating System
-
-Then, he continued playing and testing with his prototype of the game until reaching the desired product.
-
-Thus, the first version of "Ricardosoft Peleadores Mexicanos" was born
-
-
-![sc1](https://github.com/user-attachments/assets/23dfb2e9-a43a-45a2-a1fd-2762048f90dd)
+| | |
+| --- | --- |
+| Ricardo had taken the first step, he had the base for his next projects, immediately after, he began to think about the next video game, In his adolescence he played a popular game about fighting characters at arcade machines. Since then, he dreamed of someday to develop a  similar game but with Mexican characters and that the history will be carried out in national territory. In the year 2006 Ricardo started with the design of the characters and with the task of programming the game that was initially written in the C ++ programming language for the MS-DOS Operating System. Then, he continued playing and testing with his prototype of the game until reaching the desired product. Thus, the first version of "Ricardosoft Peleadores Mexicanos" was born.  |  ![sc1](https://github.com/user-attachments/assets/23dfb2e9-a43a-45a2-a1fd-2762048f90dd) |
 
 
 

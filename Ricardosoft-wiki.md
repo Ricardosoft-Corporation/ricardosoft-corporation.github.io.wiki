@@ -10,6 +10,7 @@ Ricardo Ceballos Peña, Computer engineer at the University of Guadalajara, He d
 ## Ricardosoft Mundial 1998
   A game for MS-DOS, that reflects a worldwide soccer competition.
 
+![mundial1998](https://github.com/user-attachments/assets/bce81c4f-f85e-49a5-947b-3bdb7f8a3a52)
 
 
 ## Ricardosoft Bloques
@@ -87,6 +88,7 @@ On the year 2009, Ricardo realized that the Steve Job's company had recently ope
 
 There was hope for Mexican Fighters, but the challenge was great, the SDK and technology was very new, there were few games and to program those apps it required to learn a new programming language: Objective C and a new platform. The question was, would he succeed?
 
+![1044466_10151687022823766_1943710994_n](https://github.com/user-attachments/assets/ad1a6bfd-d7f0-4f80-ae54-6cfd775e60a4)
 
 
 ## Mundial 2010 game for iPad and iPhone and for cellphones

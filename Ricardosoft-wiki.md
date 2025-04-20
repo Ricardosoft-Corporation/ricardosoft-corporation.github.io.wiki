@@ -21,16 +21,6 @@ This event was held in 2006 at the four seasons hotel in Mexico City, promoted b
 Ricardo won first place in the mobile category
 ![Ricardo on the contest](https://www.ricardosoft.com/events/event2006/image0.jpg)
 
-==A quick multi-column table with spacing==
-The quickest way to create multiple columns of text is as follows:
-{| cellpadding=5 style="margin:7px 50px 0 50px; <!--
-   -->float:right; border:0px"
-|AA || BB || CC
-|-
-|DD || EE || FF
-|}
-
-
 ## Mexican fighters for MS-DOS
 
 Ricardo had taken the first step, he had the base for his next projects, immediately after, he began to think about the next video game, In his adolescence he played a popular game about fighting characters at arcade machines. Since then, he dreamed of someday to develop a  similar game but with Mexican characters and that the history will be carried out in national territory.
@@ -115,7 +105,7 @@ Sergio sarmiento on the radio press commented:
 
 Then, in Year 2012: He created ricardored3 web application for managing personal billing, social network, job searching and ads publishing. Using the most modern techniques and development tools.
 
-In Year 2012: He rewroted the previous version of Ricardored3 to create Ricardored4 a moders web application to include electronic invoices and enterprise support.
+In Year 2013: He rewroted the previous version of Ricardored3 to create Ricardored4 a moders web application to include electronic invoices and enterprise support.
 
 ## Mexican Fighters for android
 
@@ -129,14 +119,14 @@ The game is available for free on Google Play
 
 Subsequently, in 2014, Ricardo implements World Cup 2014 for Android, a game where you can fully live the contest, allowing the player to submerge in the first round, to then classify the qualifying rounds, and if you have practice, pass to Eighth-finals or even the grand finale.
 
-It is available for free on Google Play:
+The game is available for free on Google Play:
 
 [RicardosoftFutbolMexicano 2014 for Android](https://play.google.com/store/apps/details?id=com.ricardosoft.games.android.futbolmexicano)
 
 ### Ricardosoft Mundial VR
 On the year of 2018 Ricardo developed Ricardosoft Mundial VR, this is the first mexican videogame for virtual reality
 
-It is available for free on Google Play and App store:
+The game is available for free on Google Play and App store:
 
 [Ricardosoft Futbol Mexicano VR for Android](https://play.google.com/store/apps/details?id=com.ricardosoft.games.futbolmexicano2018)
 

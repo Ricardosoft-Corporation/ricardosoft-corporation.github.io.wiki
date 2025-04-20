@@ -52,7 +52,7 @@ Ricardo reached an agreement with the company to market the game, the day he sig
 
 It was thus that "Ricardosoft  Mexicans Fighters" would become the first videogame commercialized legally and that was available in all the Mexican Republic through an online game store.
 
-After several months of sales and billing, at the end of 2008, suddenly and without prior notice, the telephone company removed the Fighters game from its online catalog. When questioned the reason of such fact they replyed that they only would accept videogames of great companies and great titles of classic superheroes
+However, after several months of sales and billing, at the end of 2008, suddenly and without prior notice, the telephone company removed the Fighters game from its online catalog. When questioned the reason of such fact they replyed that they only would accept videogames of great companies and great titles of classic superheroes
 
 It seemed the end of Mexican fighters, Mexican companies turned their backs.
 
@@ -60,7 +60,7 @@ Game Over?
 
 ## Mexican fighters for iOS
 
-that same year, Ricardo realized that the Steve Job's company had recently opened its own virtual app store called App Store, where any small or large developer could publish their creations.
+On the year 2009, Ricardo realized that the Steve Job's company had recently opened its own virtual app store called App Store, where any small or large developer could publish their creations.
 
 There was hope for Mexican Fighters, but the challenge was great, the SDK and technology was very new, there were few games and to program those apps it required to learn a new programming language: Objective C and a new platform. The question was, would he succeed?
 

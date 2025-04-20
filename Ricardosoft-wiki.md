@@ -10,6 +10,8 @@ Ricardo Ceballos Peña, Computer engineer at the University of Guadalajara, He d
 ## Ricardosoft Mundial 1998
   A game for MS-DOS, that reflects a worldwide soccer competition.
 
+
+
 ## Ricardosoft Bloques
 
 The first game that Ricardo programmed for cell phones in 2006 was simple, It consisted about to accommodate lines of four blocks or more of them of the same color to remove them and thus move to the next level, called Ricardosoft Bloques, He also implemented several versions in different programming languages such as C ++ and Java, And also for different platforms like MS-DOS, WEB pages and for cell phones.
@@ -35,17 +37,26 @@ Then, he continued playing and testing with his prototype of the game until reac
 
 Thus, the first version of "Ricardosoft Peleadores Mexicanos" was born
 
+
+
+
+
 ## Mexican fighters applet
 
 Subsequently, in the following year created a new version to be played in web pages.
 
 All their games were created from scratch without using any engine, which can be checked with the final file size.
 
+![UNADJUSTEDNONRAW_thumb_3](https://github.com/user-attachments/assets/c43c577f-73f6-45c3-b23c-6180e8a5a55e)
+
+
 ## Mexican fighters for cell phones
 
 And later another one for all cell phones that support the Java Virtual Machine.
 
 In the final product it was possible to choose one of ten different fighters where each one represents a state of the Mexican nation.
+
+![UNADJUSTEDNONRAW_thumb_1f](https://github.com/user-attachments/assets/ee3b73ff-f7a9-49c4-af12-14b55cfb8823)
 
 ## Mexican fighters in IUSACELLS's online store
 
@@ -153,3 +164,6 @@ The game is available for free on Google Play and App store:
 [Ricardosoft Futbol Mexicano VR for Android](https://play.google.com/store/apps/details?id=com.ricardosoft.games.futbolmexicano2018)
 
 [RicardosoftFutbolMexicano VR for iOS](https://apps.apple.com/mx/app/ricardosoftfutbolmexicano-2018/id1436440814)
+![ss2868x1320](https://github.com/user-attachments/assets/b2f84c0e-d5f3-42b1-b172-7a8fa608e75b)
+
+

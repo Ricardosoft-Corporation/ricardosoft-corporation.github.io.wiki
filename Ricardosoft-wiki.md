@@ -123,10 +123,6 @@ The game is available for free on Google Play
 
 [Peleadores mexicanos para android](https://play.google.com/store/apps/details?id=com.ricardosoft.games.android.peleadoresmexicanos)
 
-And he does the same for a new game of soccer: Mexican Soccer for Android, where each team represents a state of the country.
-
-It is available for free on Google Play:
-
 ## Ricardosoft Mundial 2014 for android
 
 Subsequently, in 2014, Ricardo implements World Cup 2014 for Android, a game where you can fully live the contest, allowing the player to submerge in the first round, to then classify the qualifying rounds, and if you have practice, pass to Eighth-finals or even the grand finale.

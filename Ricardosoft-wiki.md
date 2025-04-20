@@ -6,25 +6,22 @@ Welcome to the ricardosoft-corporation.github.io wiki!
 # Introduction
 
 | |  |
-| ------------- | ------------- |
+| ------------- | --- |
 | Ricardo Ceballos Peña, Computer engineer at the University of Guadalajara, He develops in his spare time some personal projects.  | ![100_0788](https://github.com/user-attachments/assets/90a95a0c-4bb3-478e-8089-f4adbfe8a0b7)  |
 
-A game for MS-DOS, that reflects a worldwide soccer com
 
 
 
 
-# History
-| | |
-| --- | --- |
-| |  |
+
+
 
 
 ## Ricardosoft Mundial 1998
 
-|  | |
+| | |
 | --- | --- |
-| A game for MS-DOS, that reflects a worldwide soccer competition. | ![mundial1998](https://github.com/user-attachments/assets/bce81c4f-f85e-49a5-947b-3bdb7f8a3a52) |
+| A game for MS-DOS, that reflects a worldwide soccer competition. |![mundial1998](https://github.com/user-attachments/assets/bce81c4f-f85e-49a5-947b-3bdb7f8a3a52)|
 
 ## Ricardosoft Bloques
 
@@ -33,16 +30,12 @@ A game for MS-DOS, that reflects a worldwide soccer com
 | The first game that Ricardo programmed for cell phones in 2006 was simple, It consisted about to accommodate lines of four blocks or more of them of the same color to remove them and thus move to the next level, called Ricardosoft Bloques, He also implemented several versions in different programming languages such as C ++ and Java, And also for different platforms like MS-DOS, WEB pages and for cell phones (2008).| ![rsbloques2](https://github.com/user-attachments/assets/6f707cad-ccd0-4fff-9fd3-80ca5e73fd14) ![BLOQUES-APPLEpng](https://github.com/user-attachments/assets/0ede5ff9-ebe6-422c-b199-d0334325e27f) |
 
 ## Second mexican videogame contest invitation
-Shortly afterwards Ricardo received an invitation to participate in the second Mexican video game contest.
 
-This event was held in 2006 at the four seasons hotel in Mexico City, promoted by the Electronic Game Show, in the contest were awarded projects of different categories and coming from all over the Mexican Republic.
+| | |
+| --- | --- |
+| Shortly afterwards Ricardo received an invitation to participate in the second Mexican video game contest. This event was held in 2006 at the four seasons hotel in Mexico City, promoted by the Electronic Game Show, in the contest were awarded projects of different categories and coming from all over the Mexican Republic. Ricardo won first place in the mobile category | ![Ricardo on the contest](https://www.ricardosoft.com/events/event2006/image0.jpg)
 
-
-
-Ricardo won first place in the mobile category
-![Ricardo on the contest](https://www.ricardosoft.com/events/event2006/image0.jpg)
-
-## Mexican fighters for MS-DOS
+## Mexican fighters for MS-DOS 
 
 | | |
 | --- | --- |

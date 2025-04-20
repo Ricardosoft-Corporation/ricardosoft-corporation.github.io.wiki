@@ -38,6 +38,7 @@ Then, he continued playing and testing with his prototype of the game until reac
 Thus, the first version of "Ricardosoft Peleadores Mexicanos" was born
 
 
+![sc1](https://github.com/user-attachments/assets/23dfb2e9-a43a-45a2-a1fd-2762048f90dd)
 
 
 

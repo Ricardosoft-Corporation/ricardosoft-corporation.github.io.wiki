@@ -123,8 +123,15 @@ The game is available for free on Google Play:
 
 [RicardosoftFutbolMexicano 2014 for Android](https://play.google.com/store/apps/details?id=com.ricardosoft.games.android.futbolmexicano)
 
-### Ricardosoft Mundial VR
-On the year of 2018 Ricardo developed Ricardosoft Mundial VR, this is the first mexican videogame for virtual reality
+## Ricardosoft Mundial VR
+On the year of 2018 Ricardo developed Ricardosoft Mundial VR, this is the first mexican videogame for virtual reality. 
+
+Some characteristics:
+
+* Capability to retrieve and store game state
+* VR mode or no VR mode
+* Play fisrst person mode ot third person mode
+* Support several languages
 
 The game is available for free on Google Play and App store:
 

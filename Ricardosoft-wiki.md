@@ -19,6 +19,7 @@ The first game that Ricardo programmed for cell phones in 2006 was simple, It co
 
 ![rsbloques2](https://github.com/user-attachments/assets/6f707cad-ccd0-4fff-9fd3-80ca5e73fd14)
 
+![BLOQUES-APPLEpng](https://github.com/user-attachments/assets/0ede5ff9-ebe6-422c-b199-d0334325e27f)
 
 ## Second mexican videogame contest invitation
 Shortly afterwards Ricardo received an invitation to participate in the second Mexican video game contest.

@@ -21,6 +21,12 @@ This event was held in 2006 at the four seasons hotel in Mexico City, promoted b
 Ricardo won first place in the mobile category
 ![Ricardo on the contest](https://www.ricardosoft.com/events/event2006/image0.jpg)
 
+{| cellpadding=5
+|AA || BB || CC
+|-
+|DD || EE || FF
+|}
+
 
 ## Mexican fighters for MS-DOS
 

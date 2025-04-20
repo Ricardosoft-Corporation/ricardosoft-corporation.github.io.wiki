@@ -14,7 +14,7 @@ Ricardo Ceballos Peña, Computer engineer at the University of Guadalajara, He d
 
 ## Ricardosoft Bloques
 
-The first game that Ricardo programmed for cell phones in 2006 was simple, It consisted about to accommodate lines of four blocks or more of them of the same color to remove them and thus move to the next level, called Ricardosoft Bloques, He also implemented several versions in different programming languages such as C ++ and Java, And also for different platforms like MS-DOS, WEB pages and for cell phones.
+The first game that Ricardo programmed for cell phones in 2006 was simple, It consisted about to accommodate lines of four blocks or more of them of the same color to remove them and thus move to the next level, called Ricardosoft Bloques, He also implemented several versions in different programming languages such as C ++ and Java, And also for different platforms like MS-DOS, WEB pages and for cell phones (2008).
 
 ![rsbloques2](https://github.com/user-attachments/assets/6f707cad-ccd0-4fff-9fd3-80ca5e73fd14)
 
@@ -61,6 +61,11 @@ And later another one for all cell phones that support the Java Virtual Machine.
 In the final product it was possible to choose one of ten different fighters where each one represents a state of the Mexican nation.
 
 ![UNADJUSTEDNONRAW_thumb_1f](https://github.com/user-attachments/assets/ee3b73ff-f7a9-49c4-af12-14b55cfb8823)
+
+In this year also a version of Ricardosoft bloques was developed for cell phones
+
+![image](https://github.com/user-attachments/assets/10ac25ce-8f32-4136-84b1-4d0219b9a91c)
+
 
 ## Mexican fighters in IUSACELLS's online store
 

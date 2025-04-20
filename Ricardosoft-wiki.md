@@ -124,15 +124,14 @@ It is available for free on Google Play:
 
 Subsequently, in 2014, Ricardo implements World Cup 2014 for Android, a game where you can fully live the contest, allowing the player to submerge in the first round, to then classify the qualifying rounds, and if you have practice, pass to Eighth-finals or even the grand finale.
 
-It is available for free on Google Play and App store
-[RicardosoftFutbolMexicano 2018 for Android](https://play.google.com/store/apps/details?id=com.ricardosoft.games.android.futbolmexicano)
+It is available for free on Google Play
+[RicardosoftFutbolMexicano 2014 for Android](https://play.google.com/store/apps/details?id=com.ricardosoft.games.android.futbolmexicano)
 
-[RicardosoftFutbolMexicano 2018 for iOS](https://apps.apple.com/mx/app/ricardosoftfutbolmexicano-2018/id1436440814)
-
-
-### Ricardosoft Mundial 2018 VR
-Ricardosoft Mundial 2018 VR is the first mexican vodeogame for virtual reality
+### Ricardosoft Mundial VR
+On the year of 2018 Ricardo developed Ricardosoft Mundial VR, this is the first mexican videogame for virtual reality
 
 It is available for free on Google Play:
 
-[Ricardosoft Futbol Mexicano VR](https://play.google.com/store/apps/details?id=com.ricardosoft.games.futbolmexicano2018)
+[Ricardosoft Futbol Mexicano VR for Android](https://play.google.com/store/apps/details?id=com.ricardosoft.games.futbolmexicano2018)
+
+[RicardosoftFutbolMexicano VR for iOS](https://apps.apple.com/mx/app/ricardosoftfutbolmexicano-2018/id1436440814)

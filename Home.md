@@ -36,14 +36,4 @@ El juego fue ampliamente cubierto en medios nacionales e internacionales:
 
 ---
 
-## 🛠️ Pasos sugeridos para publicarlo en Wikipedia:
-
-1. **Crea una cuenta en Wikipedia** (si aún no tienes).  
-2. Ve a la opción **“Crear un artículo”** y pega este borrador.  
-3. Cuida que todas las citas usen **fuentes externas verificables** (las que ya tienes son perfectas).  
-4. Marca las secciones claras: *Historia, Jugabilidad, Impacto, Legado, Referencias*.  
-5. Publica primero en tu **Zona de pruebas de usuario (sandbox)** para que otros editores lo revisen.  
-
----
-
 

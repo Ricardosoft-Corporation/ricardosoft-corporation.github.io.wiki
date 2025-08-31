@@ -27,12 +27,12 @@ El juego fue ampliamente cubierto en medios nacionales e internacionales:
 
 ## Referencias
 
-[^1]: Expansión (13 de octubre de 2009). [«Un videojuego mexicano llega al iPhone»](https://expansion.mx/tecnologia/2009/10/13/videojuego-mexicano-llega-al-iphone). *Expansión*.
-[^2]: Ricardosoft (2008). [Sitio oficial de Peleadores Mexicanos](https://www.ricardosoft.com/rspm/principal/rspm.html).
-[^3]: Gaceta UdeG (26 de mayo de 2008). «Talento U». Universidad de Guadalajara.
-[^4]: *Proceso* (18 de noviembre de 2009). «El primer juego mexicano en iPod».
-[^5]: *Milenio* (17 de septiembre de 2009). «El primer videojuego mexicano para iTunes».
-[^6]: *El Informador* (21 de septiembre de 2009). «Videojuego tapatío llega al iPod Touch».
+[^1]: Expansión (October 13, 2009). [“A Mexican video game arrives on the iPhone”](https://expansion.mx/tecnologia/2009/10/13/videojuego-mexicano-llega-al-iphone). *Expansión*.  
+[^2]: Ricardosoft (2008). [Official website of Peleadores Mexicanos](https://www.ricardosoft.com/rspm/principal/rspm.html).  
+[^3]: Gaceta UdeG (May 26, 2008). *“Talento U”*. Universidad de Guadalajara.  
+[^4]: *Proceso* (November 18, 2009). *“El primer juego mexicano en iPod”*.  
+[^5]: *Milenio* (September 17, 2009). *“El primer videojuego mexicano para iTunes”*.  
+[^6]: *El Informador* (September 21, 2009). *“Videojuego tapatío llega al iPod Touch”*.  
 
 ---
 

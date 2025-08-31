@@ -1,10 +1,10 @@
 # Ricardosoft Peleadores Mexicanos
 
-**Peleadores Mexicanos** es un videojuego mexicano de lucha desarrollado por **Ricardo Ceballos Peña** bajo la marca **Ricardosoft**. Fue publicado originalmente en **abril de 2008** en el catálogo de iUSACELL para teléfonos celulares y posteriormente lanzado en **iTunes/App Store en octubre de 2009**, convirtiéndose en el **primer videojuego mexicano disponible comercialmente en la App Store** a nivel internacional. En 2013 se publicó una versión para dispositivos Android en Google Play.
+**Peleadores Mexicanos** es un videojuego mexicano de lucha desarrollado por **Ricardo Ceballos Peña** bajo la marca **Ricardosoft**. La primera version del juego fue para MS-DOS no fue distribuida al publico pero el siguiente port fue publicado originalmente en **abril de 2008** en la tienda online de IUSACELL para teléfonos celulares, convirtiéndose en el **primer videojuego mexicano disponible comercialmente en una tienda en linea** a nivel nacional y posteriormente lanzado en **App Store en octubre de 2009**, convirtiéndose en el **primer videojuego mexicano disponible comercialmente en la App Store** a nivel internacional. En 2013 se publicó una versión para dispositivos Android en Google Play.
 
 ## Historia
 
-El proyecto comenzó como un desarrollo independiente en Guadalajara, México. La primera versión estuvo disponible en 2008 para teléfonos Nokia (modelos 6235, 6265 y 6275) a través del operador iUSACELL. Posteriormente, en 2009, se adaptó para iPhone y iPod Touch bajo el nombre *Ricardosoft Peleadores Mexicanos 2009* y se distribuyó en 77 países mediante la App Store de Apple con un costo de 1.99 USD.[^1][^2]
+El proyecto comenzó en 2006 como un desarrollo independiente en Guadalajara, México. El primer juego fue desarrollado para MS-DOS. Posteriormente la primera versión para celulares estuvo disponible en 2008 para teléfonos Nokia (modelos 6235, 6265 y 6275 entre otros) y publicada a través de la tienda online del operador IUSACELL. Posteriormente, en 2009, se adaptó para iPhone y iPod Touch bajo el nombre *Ricardosoft Peleadores Mexicanos 2009* y se distribuyó en 77 países mediante la App Store de Apple con un costo de 1.99 USD.[^1][^2]
 
 En 2013 se lanzó una versión compatible con Android, ampliando su disponibilidad en América Latina y otros territorios.
 
